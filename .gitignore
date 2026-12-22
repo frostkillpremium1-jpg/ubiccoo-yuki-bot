@@ -1,0 +1,20 @@
+# Secrets & session files
+.env
+.env.*
+*.session
+*.session-journal
+
+# Runtime data
+db.json
+db.tmp
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives & local env
+*.tar.gz
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
